@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "388311359533",
+    "project_id": "livewell-a",
+    "storage_bucket": "livewell-a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388311359533:android:3141fe5166c56b922318a4",
+        "android_client_info": {
+          "package_name": "com.livewell.livewell"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPzLiOXgZvy8r2x0_5QGv_WVECri4n2HM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

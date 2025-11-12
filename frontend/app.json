@@ -1,0 +1,77 @@
+{
+  "expo": {
+    "name": "LiveWell-A UI",
+    "slug": "livewell-a",
+    "scheme": "livewell-a",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/livewell-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/livewell-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/livewell-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.livewell.livewell",
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "notification": {
+        "icon": "./assets/livewell-icon.png",
+        "color": "#4F46E5"
+      }
+    },
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location to show nearby events.",
+          "locationAlwaysPermission": "Allow $(PRODUCT_NAME) to use your location to show nearby events.",
+          "locationWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location to show nearby events.",
+          "isAndroidBackgroundLocationEnabled": false,
+          "isAndroidForegroundServiceEnabled": false
+        }
+      ]
+    ],
+    "extra": {
+      "firebase": {
+        "apiKey": "AIzaSyDYSt9ngsLR-scaDfaDQt1sQg-MD5SMZlQ",
+        "authDomain": "livewell-a.firebaseapp.com",
+        "projectId": "livewell-a",
+        "appId": "1:388311359533:web:594dde2385b91ab32318a4",
+        "storageBucket": "livewell-a.firebasestorage.app",
+        "messagingSenderId": "388311359533",
+        "measurementId": "G-H9BQYYH5MB",
+        "vapidKey": "BKKzlywkkkzowizvuS0nNuX83rNkeyFGYA-6r5reFeF5jes731pHRA2CJ6S1jr_-3g_rCY-EdLQBWY3dsAA6Vho"
+      },
+      "router": {},
+      "eas": {
+        "projectId": "51a5998b-3951-4677-8619-12cc8f2ed9ec"
+      }
+    },
+    "owner": "thecatrgb"
+  }
+}

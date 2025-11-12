@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+langchain_chroma
+langchain_groq
+langchain_huggingface
+langchain-community
+chromadb
+redis
+openai
+pydantic
+posthog==3.0.0
+sentence_transformers
+
